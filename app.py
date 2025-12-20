@@ -14,7 +14,7 @@ BASE_UPLOAD_FOLDER = "static/uploads"
 app.config["UPLOAD_FOLDER"] = BASE_UPLOAD_FOLDER
 
 genai.configure(api_key=GEMINI_API_KEY)
-model = genai.GenerativeModel("gemini-1.5-flash")
+model = genai.GenerativeModel("gemini-2.5-flash")
 
 DB_FILE = "projects.db"
 
