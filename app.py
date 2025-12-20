@@ -154,7 +154,4 @@ def index():
 
     return render_template("index.html")
 
-# ---------------------- MAIN ---------------------- #
-if __name__ == "__main__":
-    init_db()
-    app.run(debug=True)
+os.makedirs('uploads', exist_ok=True) 
