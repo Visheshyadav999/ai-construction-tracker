@@ -154,4 +154,4 @@ def index():
 
     return render_template("index.html")
 
-os.makedirs('uploads', exist_ok=True) 
+
